@@ -1,0 +1,7 @@
+# Versions used in the paper (Python 3.11, CUDA GPU)
+torch==2.7.1
+segmentation-models-pytorch==0.5.0
+timm==1.0.28
+albumentations==2.0.8
+opencv-python-headless>=4.8
+numpy>=1.24
